@@ -51,6 +51,7 @@ export type SectionConfig = {
     name?: string;
     type?: SectionType;
     anchor?: string;
+    hidden?: boolean;
 };
 
 export type BackgroundImage = {

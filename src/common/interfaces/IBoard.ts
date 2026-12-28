@@ -141,6 +141,8 @@ export interface ILiveBoard extends LitElement {
     getAllWidgetsElements(): LiveWidget[];
 
     getSection(id: string): SectionConfig;
+    isSectionHidden(id: string): boolean;
+    applyHiddenSections(): void;
     getRibbonBySection(sectionId: string): RibbonConfig | undefined;
 
     notifyWidgets(event: FlzEvent): void;
